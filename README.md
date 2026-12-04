@@ -1,4 +1,4 @@
-# Ex.06 Complex Problem: Restaurant Website
+# Ex.05 Complex Problem: Restaurant Website
 ## Date:04-12-2026
 
 ## AIM:
@@ -530,4 +530,4 @@ h1 {
 ![alt text](<Screenshot (77).png>)
 
 ## RESULT:
-The program for designing software company website using HTML and CSS is completed successfully.
+The program for designing static Restaurant website using HTML and CSS is completed successfully.
