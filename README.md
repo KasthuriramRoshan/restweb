@@ -28,7 +28,6 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-
 home.html
 ```
 <html>
@@ -37,25 +36,24 @@ home.html
   <link rel="stylesheet" href="home.css">
 </head>
 <body>
-
-  <div class="nav">
-    <a href="home.html">HOME</a>
-    <a href="menu.html">MENU</a>
-    <a href="admin.html">ADMIN</a>
-    <a href="contact.html">CONTACT</a>
+  <header>
+      <a href="home.html">HOME</a>
+      <a href="menu.html">MENU</a>
+      <a href="admin.html">ADMIN</a>
+      <a href="contact.html">CONTACT</a>
+  </header>
+  <div class="content">
+    <h1>High Feast</h1>
+    <h2>The taste of Tamil Nadu!</h2>
+    <p>"South Indian Heritage on Every Plate"</p>
   </div>
-
-  <h1>High Feast</h1>
-  <h2 class="tagline">The taste of Tamil Nadu!</h2>
-  <p class="quote">"South Indian Heritage on Every Plate"</p>
-  <p class="intro">A South Indian restaurant that brings authentic dishes and rich curries straight from traditional Tamil Nadu recipes.</p>
-
   <div class="photos">
-    <img src="screen1.png" alt="Dining hall">
-    <img src="screen2.png" alt="Courtyard">
+    <img src="screen.png" alt="Dining Area">
   </div>
 
-  <div class="footer">&copy; KASTHURIRAM ROSHAN G B - 26018672</div>
+  <footer>
+    <p>&copy; KASTHURIRAM ROSHAN G B - 26018672</p>
+  </footer>
 
 </body>
 </html>
@@ -63,72 +61,58 @@ home.html
 
 home.css
 ```
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  color: white;
-  background-color: brown;
+header{
+    position: fixed;
+    display: flex;
+    background-color: cyan;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px ;
 }
-.nav {
-  float: right;
-  width: 550px;
-  margin: 20px;
-  padding: 15px;
-  text-align: center;
-  background-color: white;
-  border: 2px solid #7a1f2b;
+
+body{
+    background-color: lightblue;
 }
-.nav a {
-  color: #7a1f2b;
-  font-size: 18px;
-  margin: 0 20px;
-  text-decoration: none;
+
+h1{
+    text-align: center;
+    color: purple;
 }
-h1 {
-  clear: both;
-  margin: 0;
-  padding: 20px 40px 0 40px;
-  font-family: Verdana, sans-serif;
-  font-size: 70px;
-  color: #f2b84b;
-  text-transform: uppercase;
+header a{
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: black;
 }
-.footer {
-  width: 100%;
-  position: fixed;
-  bottom: 0;
-  padding: 8px;
-  background-color: #2a1810;
-  color: #fbf1dc;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 20px;
 }
-.tagline {
-  margin: 0;
-  padding: 10px 40px;
-  font-family: Verdana, sans-serif;
-  font-size: 36px;
-  font-weight: normal;
+
+.photos{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
 }
-.quote {
-  text-align: center;
-  font-family: Verdana, sans-serif;
-  font-style: italic;
-  font-size: 22px;
+
+.photos img{
+    width: 500px;
+    height: 250px;
 }
-.intro {
-  text-align: center;
-  font-family: Verdana, sans-serif;
-  font-size: 20px;
-}
-.photos {
-  text-align: center;
-}
-.photos img {
-  width: 40%;
-  height: 300px;
-  margin: 20px 3%;
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: cyan;
+    text-align: center;
+    padding: 2px;
 }
 ```
 
@@ -140,54 +124,23 @@ menu.html
   <link rel="stylesheet" href="menu.css">
 </head>
 <body>
-  <div class="nav">
+  <header>
     <a href="home.html">HOME</a>
     <a href="menu.html">MENU</a>
     <a href="admin.html">ADMIN</a>
     <a href="contact.html">CONTACT</a>
-  </div>
-
+  </header>
   <h1>Menu</h1>
   <div class="container">
-    <div class="card">
-      <img src="vaadai.jpeg" alt="Vaadai">
-      <h3>Vaadai</h3>
-      <p>Rs. 10</p>
-    </div>
-    <div class="card">
-      <img src="Dosai.jpeg" alt="Dosai">
-      <h3>Dosai</h3>
-      <p>Rs. 50</p>
-    </div>
     <div class="card">
       <img src="idli.jpeg" alt="Idli">
       <h3>Idli</h3>
       <p>Rs. 15</p>
     </div>
     <div class="card">
-      <img src="puttu.jpeg" alt="Puttu">
-      <h3>Puttu</h3>
-      <p>Rs. 80</p>
-    </div>
-    <div class="card">
-      <img src="aapaam.jpeg" alt="Aapaam">
-      <h3>Aapaam</h3>
-      <p>Rs. 20</p>
-    </div>
-    <div class="card">
-      <img src="FullMeals.jpeg" alt="Full Meals">
-      <h3>Full Meals</h3>
-      <p>Rs. 150</p>
-    </div>
-    <div class="card">
-      <img src="kuzhipaniyaram.jpeg" alt="Kuzhipaniyaram">
-      <h3>Kuzhipaniyaram</h3>
-      <p>Rs. 50</p>
-    </div>
-    <div class="card">
-      <img src="uthapaam.jpeg" alt="Uthapaam">
-      <h3>Uthapaam</h3>
-      <p>Rs. 50</p>
+      <img src="vaadai.jpeg" alt="Vaadai">
+      <h3>Vaadai</h3>
+      <p>Rs. 10</p>
     </div>
     <div class="card">
       <img src="poori.jpeg" alt="Poori">
@@ -201,7 +154,7 @@ menu.html
     </div>
   </div>
 
-  <div class="footer">&copy; KASTHURIRAM ROSHAN G B - 26018672 </div>
+  <footer>&copy; KASTHURIRAM ROSHAN G B - 26018672 </footer>
 
 </body>
 </html>
@@ -209,80 +162,62 @@ menu.html
 
 menu.css
 ```
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  color: white;
-  background-color: brown;
+header{
+    position: fixed;
+    display: flex;
+    background-color: cyan;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px ;
 }
 
-.nav {
-  float: right;
-  width: 550px;
-  margin: 20px;
-  padding: 15px;
-  text-align: center;
-  background-color: #fbf1dc;
-  border: 2px solid #7a1f2b;
+header a{
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+}
+body{
+    background-color: lightblue;
 }
 
-.nav a {
-  color: #7a1f2b;
-  font-size: 18px;
-  margin: 0 20px;
-  text-decoration: none;
+h1{
+    text-align: center;
+    margin-top: 70px;
+    color: black;
 }
 
-h1 {
-  clear: both;
-  margin: 0;
-  padding: 20px 40px 0 40px;
-  font-family: Verdana, sans-serif;
-  font-size: 70px;
-  color: #f2b84b;
-  text-transform: uppercase;
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 100px;
+    gap: 50px;
 }
 
-.footer {
-  width: 100%;
-  position: fixed;
-  bottom: 0;
-  padding: 8px;
-  background-color: #2a1810;
-  color: #fbf1dc;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.card{
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
 }
 
-.container {
-  padding: 20px 30px;
-  text-align: center;
+.card img{
+    width: 100%;
+    height: 150px;
 }
 
-.card {
-  display: inline-block;
-  width: 180px;
-  margin: 10px;
-  padding: 15px;
-  background-color: #fbf1dc;
-  color: #2a1810;
-  border-radius: 10px;
-}
-
-.card img {
-  width: 180px;
-  height: 150px;
-  border-radius: 8px;
-}
-
-.card h3 {
-  margin: 10px 0 5px 0;
-}
-
-.card p {
-  margin: 0;
-  color: #7a1f2b;
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: cyan;
+    text-align: center;
+    padding: 2px;
 }
 ```
 
@@ -295,53 +230,40 @@ admin.html
 </head>
 <body>
 
-  <div class="nav">
+  <header>
     <a href="home.html">HOME</a>
     <a href="menu.html">MENU</a>
     <a href="admin.html">ADMIN</a>
     <a href="contact.html">CONTACT</a>
-  </div>
+  </header>
 
   <h1>Administration Team</h1>
   <div class="container">
     <div class="card">
-      <img src="w0.jpeg" alt="KASTHURIRAM ROSHAN G B">
+      <img src="roshan.jpeg" alt="KASTHURIRAM ROSHAN">
       <h3>Roshan</h3>
-      <p>CEO</p>
+      <p>Manager</p>
     </div>
     <div class="card">
-      <img src="w1.jpeg" alt="">
-      <h3>Clint jeff</h3>
-      <p>Restaurant Manager</p>
-    </div>
-    <div class="card">
-      <img src="w5.jpg" alt="Emily Johnson">
-      <h3>Emily Johnson</h3>
+      <img src="manikandan.jpg" alt="Manikandan">
+      <h3>Manikandan</h3>
       <p>Head Chef</p>
     </div>
     <div class="card">
-      <img src="W3.jpeg" alt="Oliver Smith">
-      <h3>Oliver Smith</h3>
-      <p>Sous Chef</p>
+      <img src="karthi.jpg" alt="Karthi">
+      <h3>Karthi</h3>
+      <p>Waiter</p>
     </div>
     <div class="card">
-      <img src="w6.jpg" alt="Sophia Clark">
-      <h3>Sophia Clark</h3>
-      <p>Waitress</p>
-    </div>
-    <div class="card">
-      <img src="w7.jpg" alt="Marco Rossi">
-      <h3>Marco Rossi</h3>
+      <img src="vijay.jpg" alt="Vijay">
+      <h3>Vijay</h3>
       <p>Cashier</p>
-    </div>
-    <div class="card">
-      <img src="w2.jpeg" alt="Harry Taylor">
-      <h3>Harry Taylor</h3>
-      <p>Cleaner</p>
     </div>
   </div>
 
-  <div class="footer">&copy; KASTHURIRAM ROSHAN G B - 26018672</div>
+  <footer>
+    <p>&copy; KASTHURIRAM ROSHAN G B - 26018672</p>
+  </footer>
 
 </body>
 </html>
@@ -349,77 +271,65 @@ admin.html
 
 admin.css
 ```
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  color: white;
-  background-color: brown;
+header{
+    position: fixed;
+    display: flex;
+    background-color: cyan;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px ;
 }
 
-.nav {
-  float: right;
-  width: 550px;
-  margin: 20px;
-  padding: 15px;
-  text-align: center;
-  background-color: #fbf1dc;
-  border: 2px solid #7a1f2b;
-}
-.nav a {
-  color: #7a1f2b;
-  font-size: 18px;
-  margin: 0 20px;
-  text-decoration:none;
+header a{
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: black;
 }
 
-h1 {
-  clear: both;
-  margin: 0;
-  padding: 20px 40px 0 40px;
-  font-family: Verdana, sans-serif;
-  font-size: 70px;
-  color: #f2b84b;
-  text-transform: uppercase;
+body{
+    background-color: lightblue;
 }
 
-.footer {
-  width: 100%;
-  position: fixed;
-  bottom: 0;
-  padding: 8px;
-  background-color: #2a1810;
-  color: #fbf1dc;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+h1{
+    text-align: center;
+    margin-top: 70px;
+    color: black;
 }
 
-.container {
-  padding: 20px 30px;
-  text-align: center;
-}
-.card {
-  display: inline-block;
-  width: 200px;
-  margin: 10px;
-  padding: 15px;
-  background-color: #fbf1dc;
-  color: #2a1810;
-  border-radius: 10px;
-}
-.card img {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;      
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 100px;
+    gap: 50px;
 }
 
-.card h3 {
-  margin: 10px 0 5px 0;
+.card{
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    padding: 10px;
 }
 
-.card p {
-  margin: 0;
-  color: #7a1f2b;
+.card img{
+    width: 100%;
+    height: 200px;
+}
+
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: cyan;
+    text-align: center;
+    padding: 2px;
 }
 ```
 
@@ -431,16 +341,16 @@ contact.html
   <link rel="stylesheet" href="contact.css">
 </head>
 <body>
-  <div class="nav">
+  <header>
     <a href="home.html">HOME</a>
     <a href="menu.html">MENU</a>
     <a href="admin.html">ADMIN</a>
     <a href="contact.html">CONTACT</a>
-  </div>
+  </header>
 
   <h1>Contact</h1>
 
-  <div class="contact">
+  <div class="content">
     <h2>Visit us at:</h2>
     <p>High Feast<br>
     15, High Street,<br>
@@ -454,7 +364,9 @@ contact.html
     <p><a href="mailto:highfeast@gmail.com">highfeast@gmail.com</a></p>
   </div>
 
-  <div class="footer">&copy; KASTHURIRAM ROSHAN G B - 26018672</div>
+  <footer>
+    <p>&copy; KASTHURIRAM ROSHAN G B - 26018672</p>
+  </footer>
 
 </body>
 </html>
@@ -462,72 +374,57 @@ contact.html
 
 contact.css
 ```
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  color: white;
-  background-color: brown;
+header{
+    position: fixed;
+    display: flex;
+    background-color: cyan;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px ;
 }
 
-.nav {
-  float: right;
-  width: 550px;
-  margin: 20px;
-  padding: 15px;
-  text-align: center;
-  background-color: #fbf1dc;
-  border: 2px solid #7a1f2b;
+body{
+    background-color: lightblue;
 }
 
-.nav a {
-  color: #7a1f2b;
-  font-size: 18px;
-  margin: 0 20px;
-  text-decoration: none;
+header a{
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: black;
 }
 
-h1 {
-  clear: both;
-  margin: 0;
-  padding: 20px 40px 0 40px;
-  font-family: Verdana, sans-serif;
-  font-size: 70px;
-  color: #f2b84b;
-  text-transform: uppercase;
+h1{
+    text-align: center;
+    margin-top: 70px;
+    color: black;
 }
 
-.footer {
-  width: 100%;
-  position: fixed;
-  bottom: 0;
-  padding: 8px;
-  background-color: #2a1810;
-  color: #fbf1dc;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    text-align: left;
+    padding: 20px;
+    margin: 20px;
 }
 
-.contact {
-  padding: 10px 60px;
-  line-height: 1.5;
-}
-
-.contact h2 {
-  margin-top: 30px;
-  color: #f2b84b;
-}
-
-.contact a {
-  color: white;
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: cyan;
+    text-align: center;
+    padding: 2px;
 }
 ```
-
 ## OUTPUT:
-![alt text](<Screenshot (78).png>)
-![alt text](<Screenshot (75).png>)
-![alt text](<Screenshot (76).png>)
-![alt text](<Screenshot (77).png>)
+![alt text](<Screenshot (82).png>)
+![alt text](<Screenshot (83).png>)
+![alt text](<Screenshot (84).png>)
+![alt text](<Screenshot (85).png>)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
